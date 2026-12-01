@@ -6,7 +6,6 @@ def readInput(filename):
             fileContent.append(line.strip())
     return fileContent
 
-
 def printLines(lines):
     for line in lines:
         print(line)

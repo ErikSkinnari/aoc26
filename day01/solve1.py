@@ -14,7 +14,6 @@ def sortItemsByIntValues(items):
     sortedItems = sorted(items.items(), key=lambda x: int(x[1]))
     return sortedItems
 
-
 items = dict()
 handleItems()
 items = sortItemsByIntValues(items)

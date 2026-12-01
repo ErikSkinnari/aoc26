@@ -1,10 +1,6 @@
 def readInput(filename):
-    fileContent = []
-    file = open(filename, "r")
-    for line in file:
-        if line != "\n":
-            fileContent.append(line.strip())
-    return fileContent
+    with open(filename) as file:
+        return file.read().splitlines()
 
 def printLines(lines):
     for line in lines:

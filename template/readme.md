@@ -1,4 +1,4 @@
-# AOC 25 day X
+# AOC 26 day X
 
 ## Part 1
 

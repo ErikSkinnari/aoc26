@@ -1,10 +1,4 @@
-fileContent = open("testinput", "r")
+import utils
 
-input = []
-
-for line in fileContent:
-    if line != "\n":
-        input.append(line.strip())
-
-for content in input:
-    print(content)
+input = utils.readInput("input")
+utils.printLines(input)
